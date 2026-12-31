@@ -149,6 +149,8 @@ async function main() {
       return callApi('clients/save', { method: 'POST', body: readJsonInput(flags) });
     case 'suppliers':
       return callApi('suppliers');
+    case 'save-supplier':
+      return callApi('suppliers/save', { method: 'POST', body: readJsonInput(flags) });
     case 'prices':
       return callApi('prices', {
         query: {
@@ -159,6 +161,10 @@ async function main() {
           limit: flags.limit,
         },
       });
+    case 'save-price':
+      return callApi('prices/save', { method: 'POST', body: readJsonInput(flags) });
+    case 'upsert-prices':
+      return callApi('prices/upsert-batch', { method: 'POST', body: readJsonInput(flags) });
     case 'price-history':
       return callApi('prices/history', { query: { item_id: flags.item_id } });
     case 'templates':
@@ -210,7 +216,7 @@ async function main() {
       });
     default:
       fail(
-        'Comando no reconocido. Usa: bootstrap, dashboard, rate, sync-rate, clients, save-client, suppliers, prices, price-history, templates, statuses, quotes, quote, next-code, save-quote, set-status, duplicate, revision, export-links, audit.'
+        'Comando no reconocido. Usa: bootstrap, dashboard, rate, sync-rate, clients, save-client, suppliers, save-supplier, prices, save-price, upsert-prices, price-history, templates, statuses, quotes, quote, next-code, save-quote, set-status, duplicate, revision, export-links, audit.'
       );
   }
 }

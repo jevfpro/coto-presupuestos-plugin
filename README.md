@@ -54,6 +54,8 @@ node scripts/coto_cli.mjs dashboard
    - *"¿Qué artículos de cables tienen precios desactualizados?"*
    - *"Cambia el presupuesto PRE-2026-0002 a estado En revisión y genera los enlaces de Excel y PDF."*
 
+- **Carga segura de listas de precios desde chat:** el asistente puede desglosar listas enviadas en Excel, CSV, PDF, foto o texto, crear proveedores nuevos (`save-supplier`) y agregar/actualizar precios (`upsert-prices` / `save-price`) tras tu confirmación, manteniendo bloqueados el borrado y el reemplazo total de listas.
+
 Los enlaces de descarga (`pdf_url`, `xlsx_url`, `xls_url`) están firmados temporalmente (24 horas por defecto), por lo que se abren directamente en el navegador del teléfono sin pedir inicio de sesión.
 
 Consulta la guía completa paso a paso para ambos teléfonos en `../MANUAL_MOVIL_ANTIGRAVITY.md`.
