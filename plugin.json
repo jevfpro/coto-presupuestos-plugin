@@ -1,0 +1,12 @@
+{
+  "name": "coto-presupuestos",
+  "displayName": "Presupuestos Coto Ingeniería",
+  "version": "1.0.0",
+  "description": "Asistente y equipo de agentes para consultar precios de proveedores, tasa BCV, crear y revisar presupuestos eléctricos y entregar enlaces de descarga PDF/Excel desde el chat de Antigravity.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Prepara un presupuesto para un tablero general TGBT 400A con medición en USD y bolívares BCV",
+    "Busca interruptores caja moldeada 250A en la lista de proveedores y verifica si hay precios vencidos",
+    "Genera los enlaces de descarga en PDF y Excel del último presupuesto aprobado"
+  ]
+}
